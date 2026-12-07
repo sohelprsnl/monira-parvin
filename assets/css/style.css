@@ -1312,3 +1312,8 @@ footer a.credit-l:hover { color: #fff; }
 @media (max-width: 760px) { .hero-photo img { width: 200px; height: auto; } .hero-photo::after { inset: 10px -10px -10px 10px; } }
 @media (max-width: 380px) { .hero-photo img { width: 180px; height: auto; } }
 .contact-photo img { aspect-ratio: 1122 / 1402; object-fit: contain; }
+
+/* BSc year-by-year result checks (Sohel, 7 Dec). */
+.yr-head { margin-top: 18px; font-size: 1rem; font-weight: 700; color: var(--text-strong); }
+.yr-note { margin-top: 6px; font-size: .92rem; color: var(--text-muted); }
+.yr-facts { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
